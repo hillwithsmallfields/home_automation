@@ -9,3 +9,7 @@ connector (live, neutral, large element, small element) ready to fit a
 controller board; I'll use a mains-powered EPS32 board with two
 on-board 10A relays.
 
+The controller board dimensions are 75mm x 50mm with mounting holes
+offset 2.5mm from each corner, and the display and button board
+dimensions are 91mm x 44mm with 3mm diameter holes 3mm from each
+corner.

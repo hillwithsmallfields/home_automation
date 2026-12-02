@@ -13,3 +13,7 @@ flame-effect lighting.
 This will work in conjunction with the room lighting controller (also
 in this repo) which will host the remote temperature sensor at a
 suitable distance from the electric hearth.
+
+The controller board dimensions are 80mm x 46mm with 3mm diameter
+mounting holes 3mm from each corner, and the triac board dimensions
+are 72mm x 60mm with no mounting holes.

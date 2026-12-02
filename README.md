@@ -11,11 +11,11 @@ for more channels.
 
 The boards are programmable over serial ports, and as they have live
 mains on them, I've bought an opto-isolated USB-serial converter.  I
-don't like the idea of having a mains cable with live downstream tails
+don't like the idea of having a mains cable with live downstream bare tails
 to connect to the boards while I'm developing with them, so the first
 stage of the hardware will be to connect multipin connectors to the
 boards and to a mains cable and dummy loads.  I'm using
-[these 4-pin connectors]([https://www.vehiclewiringproducts.co.uk/products/multi-connectors-6-3mm?variant=52514299380048)
+[these 4-pin connectors](https://www.vehiclewiringproducts.co.uk/products/multi-connectors-6-3mm?variant=52514299380048)
 for two-channel control (live, neutral, two switched live outputs) and
 [these 6-pin connectors](https://www.vehiclewiringproducts.co.uk/products/multi-connectors-6-3mm?variant=52514299412816)
 for four-channel control (live, neutral, four switched live outputs);

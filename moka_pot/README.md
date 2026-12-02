@@ -28,3 +28,5 @@ signals cycling it between them:
  - `keep warm` (from a timer from having been `on` for long enough);
    lasts for a set time, before returning to `off`
    
+The board dimensions are 80mm x 46mm with 3mm diameter mounting holes
+3mm in from each corner.
